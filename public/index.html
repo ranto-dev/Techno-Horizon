@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Techno Explorer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css"> <!-- SCSS compilé ici -->
+</head>
+<body>
+
+  <header>
+    <div class="container header-content">
+      <h1>🚀 Techno Explorer</h1>
+      <p>Explorez les technologies populaires dans le monde IT</p>
+    </div>
+  </header>
+
+  <nav class="navbar">
+    <div class="container nav-content">
+      <input type="text" placeholder="🔍 Rechercher une techno..." id="search" />
+      <select id="filter-type">
+        <option value="">Filtrer par type</option>
+        <option value="framework">Framework</option>
+        <option value="langage">Langage</option>
+        <option value="librairie">Librairie</option>
+        <option value="outil">Outil</option>
+      </select>
+    </div>
+  </nav>
+
+  <main>
+    <section id="technos" class="container techno-grid">
+      <!-- JS injecte ici les cartes techno -->
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© 2025 Techno Explorer — Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <script>
+    const queryGetAllTechnos = \`
+      {
+        allTechno {
+          id
+          techno
+          description
+          communaute
+          type
+          categorie
+          popularite
+          utilisationPrincipale
+        }
+      }
+    \`;
+
+    async function displayTechnos() {
+      try {
+        const response = await fetch("/graphql", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json"
+          },
+          body: JSON.stringify({ query: queryGetAllTechnos })
+        });
+
+        const data = await response.json();
+
+        if (data.errors) {
+          console.error("GraphQL error:", data.errors);
+          return;
+        }
+
+        const technos = document.querySelector("#technos");
+
+        if (!technos) {
+          console.error("#technos element not found");
+          return;
+        }
+
+        technos.innerHTML = "";
+
+        data.data.allTechno.forEach(tech => {
+          const card = document.createElement("div");
+          card.className = "card";
+          card.innerHTML = \`
+            <span class="badge">\${tech.popularite}</span>
+            <h3>\${tech.techno}</h3>
+            <p><strong>Description:</strong> \${tech.description}</p>
+            <p><strong>Type:</strong> \${tech.type}</p>
+            <p><strong>Catégorie:</strong> \${tech.categorie}</p>
+            <p><strong>Utilisation:</strong> \${tech.utilisationPrincipale}</p>
+            <p><strong>Communauté:</strong> \${tech.communaute}</p>
+          \`;
+          technos.appendChild(card);
+        });
+      } catch (err) {
+        console.error("Fetch error:", err);
+      }
+    }
+
+    document.addEventListener("DOMContentLoaded", displayTechnos);
+  </script>
+</body>
+</html>
