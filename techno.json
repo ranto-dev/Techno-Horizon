@@ -1,92 +1,102 @@
 [
   {
-    "id": "1",
-    "techno": "JavaScript",
-    "description": "Un langage de programmation de haut niveau, essentiel pour le développement web front-end, et de plus en plus utilisé sur le back-end via Node.js.",
-    "communaute": 17500000,
-    "type": "Langage",
-    "categorie": "Haut niveau",
-    "popularite": "Extrêmement élevée",
-    "utilisationPrincipale": "Développement web front-end et back-end."
-  },
-  {
-    "id": "2",
-    "techno": "Python",
-    "description": "Un langage polyvalent et lisible, très populaire dans les domaines de la science des données, de l'apprentissage automatique et du développement web.",
-    "communaute": 15700000,
-    "type": "Langage",
-    "categorie": "Haut niveau",
-    "popularite": "Élevée et en forte croissance",
-    "utilisationPrincipale": "Data science, IA, back-end web, scripts d'automatisation."
-  },
-  {
-    "id": "3",
+    "id": 1,
     "techno": "React",
-    "description": "Une bibliothèque JavaScript pour la construction d'interfaces utilisateur déclaratives, maintenue par Facebook. Elle se base sur un modèle de composants réutilisables.",
-    "communaute": 9500000,
+    "description": "Bibliothèque JavaScript pour créer des interfaces utilisateurs",
+    "communaute": "Large",
+    "type": "Librairie",
+    "categorie": "Frontend",
+    "popularite": "★★★★★",
+    "utilisationPrincipale": "Création d'interfaces dynamiques"
+  },
+  {
+    "id": 2,
+    "techno": "Node.js",
+    "description": "Environnement JavaScript côté serveur",
+    "communaute": "Large",
+    "type": "Environnement",
+    "categorie": "Backend",
+    "popularite": "★★★★★",
+    "utilisationPrincipale": "Applications web et APIs"
+  },
+  {
+    "id": 3,
+    "techno": "Django",
+    "description": "Framework web Python très complet",
+    "communaute": "Solide",
     "type": "Framework",
-    "categorie": "Front-end",
-    "popularite": "Très élevée, un standard de l'industrie.",
-    "utilisationPrincipale": "Applications web à page unique (SPA), interfaces utilisateur dynamiques."
+    "categorie": "Backend",
+    "popularite": "★★★★☆",
+    "utilisationPrincipale": "Sites web sécurisés et performants"
   },
   {
-    "id": "4",
-    "techno": "Docker",
-    "description": "Une plateforme de conteneurisation qui simplifie le déploiement d'applications en les isolant dans des environnements autonomes et portables.",
-    "communaute": 6500000,
-    "type": "Outil",
-    "categorie": "DevOps",
-    "popularite": "Indispensable dans l'écosystème de développement et de déploiement moderne.",
-    "utilisationPrincipale": "Déploiement, gestion des environnements, CI/CD."
+    "id": 4,
+    "techno": "Flutter",
+    "description": "SDK pour créer des applications multiplateformes",
+    "communaute": "En croissance",
+    "type": "Framework",
+    "categorie": "Mobile",
+    "popularite": "★★★★☆",
+    "utilisationPrincipale": "Applications Android/iOS avec une seule base de code"
   },
   {
-    "id": "5",
-    "techno": "TypeScript",
-    "description": "Un sur-ensemble typé de JavaScript. Il permet de détecter les erreurs de code plus tôt et d'améliorer la maintenabilité des grands projets.",
-    "communaute": 7500000,
-    "type": "Langage",
-    "categorie": "Haut niveau",
-    "popularite": "En forte croissance, adopté par de nombreux projets JavaScript.",
-    "utilisationPrincipale": "Amélioration de la robustesse des applications JavaScript."
-  },
-  {
-    "id": "6",
-    "techno": "Rust",
-    "description": "Un langage de programmation système qui se concentre sur la sécurité de la mémoire, la performance et la concurrence, sans nécessiter de 'garbage collector'.",
-    "communaute": 2800000,
-    "type": "Langage",
-    "categorie": "Bas niveau",
-    "popularite": "En pleine ascension, souvent désigné comme 'le plus aimé' par la communaute.",
-    "utilisationPrincipale": "Systèmes d'exploitation, moteurs de jeux, services web à haute performance."
-  },
-  {
-    "id": "7",
-    "techno": "Go",
-    "description": "Un langage de programmation open source, conçu par Google pour être simple, fiable et efficace, notamment pour la construction de logiciels de réseau et de systèmes.",
-    "communaute": 3200000,
-    "type": "Langage",
-    "categorie": "Bas niveau",
-    "popularite": "Très utilisée pour les microservices et les infrastructures en cloud.",
-    "utilisationPrincipale": "Développement back-end, services cloud, logiciels de réseau."
-  },
-  {
-    "id": "8",
+    "id": 5,
     "techno": "Vue.js",
-    "description": "Un framework JavaScript progressif pour construire des interfaces utilisateur. Il est apprécié pour sa simplicité et sa courbe d'apprentissage douce.",
-    "communaute": 4200000,
+    "description": "Framework progressif pour construire des interfaces web",
+    "communaute": "Active",
     "type": "Framework",
-    "categorie": "Front-end",
-    "popularite": "Très populaire, notamment en Asie et en Europe.",
-    "utilisationPrincipale": "Développement front-end, applications web progressives (PWA)."
+    "categorie": "Frontend",
+    "popularite": "★★★★☆",
+    "utilisationPrincipale": "SPAs et dashboards"
+  },
+  {
+    "id": 6,
+    "techno": "PostgreSQL",
+    "description": "Système de base de données relationnelle open-source",
+    "communaute": "Mature",
+    "type": "SGBD",
+    "categorie": "Base de données",
+    "popularite": "★★★★★",
+    "utilisationPrincipale": "Stockage de données relationnelles"
+  },
+  {
+    "id": 7,
+    "techno": "TypeScript",
+    "description": "Surensemble de JavaScript typé statiquement",
+    "communaute": "Très active",
+    "type": "Langage",
+    "categorie": "Frontend/Backend",
+    "popularite": "★★★★☆",
+    "utilisationPrincipale": "Développement JS sécurisé à grande échelle"
+  },
+  {
+    "id": 8,
+    "techno": "Tailwind CSS",
+    "description": "Framework CSS utilitaire-first",
+    "communaute": "Croissante",
+    "type": "Framework",
+    "categorie": "Style",
+    "popularite": "★★★★☆",
+    "utilisationPrincipale": "Création rapide d'interfaces stylisées"
   },
   {
     "id": 9,
-    "techno": "C++",
-    "description": "Un langage de programmation système qui se concentre sur la sécurité de la mémoire, la performance et la concurrence, sans nécessiter de 'garbage collector'.",
-    "communaute": 40000,
-    "type": "Langage",
-    "categorie": "Bas niveau",
-    "popularite": "Très bonne impréssion sur les marchés de la Tech",
-    "utilisationPrincipale": "Systèmes d'exploitation, moteurs de jeux"
+    "techno": "Laravel",
+    "description": "Framework PHP élégant pour le développement web",
+    "communaute": "Importante",
+    "type": "Framework",
+    "categorie": "Backend",
+    "popularite": "★★★★☆",
+    "utilisationPrincipale": "Sites web robustes en PHP"
+  },
+  {
+    "id": 10,
+    "techno": "MongoDB",
+    "description": "Base de données NoSQL orientée documents",
+    "communaute": "Active",
+    "type": "SGBD",
+    "categorie": "Base de données",
+    "popularite": "★★★★☆",
+    "utilisationPrincipale": "Applications nécessitant une structure flexible"
   }
 ]

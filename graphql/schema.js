@@ -2,10 +2,10 @@ import { buildSchema } from "graphql";
 
 export default buildSchema(`
     type Techno {
-        id: ID!
+        id: IDgit !
         techno: String!
         description: String!
-        communaute: Int!
+        communaute: String!
         type: String!
         categorie: String!
         popularite: String!
@@ -14,7 +14,7 @@ export default buildSchema(`
 
     type RootQuery {
         allTechno: [Techno]!
-        oneTechno(id: String!): Techno!
+        oneTechno(id: Int!): Techno!
         filteredTechno(type: String!): [Techno]!
     }
 
